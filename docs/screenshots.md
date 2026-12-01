@@ -1,6 +1,6 @@
 # 产品界面图集
 
-[项目首页与完整需求](../README.md) · [产品案例](product-case.md) · [流程与时序图](diagrams.md) · [讲解提纲](walkthrough.md)
+[项目首页](../README.md) · [功能清单](requirements.md) · [产品案例](product-case.md) · [流程与时序图](diagrams.md) · [讲解提纲](walkthrough.md)
 
 15 张截图取自实际程序，使用独立的虚构演示数据。人物用「对象 A」等代称，单位和部门用「某局」「某单位」「某部门」等代称。点击图片查看原图。
 
