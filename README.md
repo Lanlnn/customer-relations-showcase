@@ -66,6 +66,6 @@
 
 [功能清单](docs/requirements.md) · [产品案例](docs/product-case.md) · [流程图解](docs/diagrams.md) · [交付与验收](docs/technical-delivery.md#交付与验收)
 
-## 合作与内推
+## 开源
 
-[wanlann93@gmail.com](mailto:wanlann93@gmail.com)
+本项目已开源，欢迎查看、学习与交流。如需引用截图或文档，请注明出处。
